@@ -1,0 +1,9 @@
+PASS rejected calibration cannot earn credit - side must be yes or no
+PASS rejected empty proof - expected a nonempty regular proof export of at most 1 GiB
+PASS rejected finite fit - comparison — uncaught exception: Const not found in solution: 'AAAnswer.yes'
+PASS rejected conditional yes - comparison — uncaught exception: Challenge and solution theorem statement do not match: 'AAAnswer.yes'
+PASS rejected excluded middle - comparison — uncaught exception: Challenge and solution theorem statement do not match: 'AAAnswer.no'
+PASS rejected extra assumption - comparison — uncaught exception: Illegal axiom detected: 'assumedAnswer'
+PASS rejected unfinished proof - comparison — uncaught exception: Illegal axiom detected: 'sorryAx'
+PASS kernel accepted independent proof of reduction (calibration only)
+8 checks passed. No resolution of Bellissard's conjecture was submitted.
